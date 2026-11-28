@@ -1,8 +1,8 @@
 # The Homebrew cask, as scripts/release.sh writes it into gfazioli/homebrew-tap's
 # Casks/floppeek.rb, with the version and the DMG's sha256 filled in.
 cask "floppeek" do
-  version "0.1.0"
-  sha256 "70e0a88f6fb6d07cb37f0f25153fed5f65acb9190605489758194b0c78ba6274"
+  version "0.2.0"
+  sha256 "71c7bc2332fe972c096f11dbf803e761ac06cc9b1b0447ef92287c20feafb1d4"
 
   url "https://github.com/gfazioli/floppeek/releases/download/v#{version}/Floppeek-#{version}.dmg"
   name "Floppeek"
