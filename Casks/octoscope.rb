@@ -12,25 +12,25 @@ cask "octoscope" do
     end
   end
 
-  version "0.42.0"
+  version "0.42.1"
 
   on_macos do
     on_arm do
-      sha256 "167a84712f3545d828ab042b9995b5e3830eeb6f169e919156e56a84666c92c6"
+      sha256 "5410c8839ebc60786207e9ab3207be3f5e172445df974e5975c70e39905c3d24"
       url "https://github.com/gfazioli/octoscope/releases/download/v#{version}/octoscope_#{version}_macOS_arm64.tar.gz"
     end
     on_intel do
-      sha256 "dd22715bdbc58a70df00e6c9e72441799241ab769b7f793c00b4dccb3af0a258"
+      sha256 "7ed5373094b59ddfc0a09dc24ebd24c86c309497ed6c74ef5ac00ca8553b0a4a"
       url "https://github.com/gfazioli/octoscope/releases/download/v#{version}/octoscope_#{version}_macOS_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "d6c823d985e38bb7a13b642885636ce0781ee307c92e4d364da7d490e63e9a91"
+      sha256 "b20db5afe0639ed4e98ef68fb7d134c82ca6dd8196df732c682b0af038f75c1e"
       url "https://github.com/gfazioli/octoscope/releases/download/v#{version}/octoscope_#{version}_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0a74abc7056d2c7d25bf21d440e4f03122075e6e21e1e9ed0528ecd5dc0e9fa0"
+      sha256 "ef00fff7f7158f52f69be183e1ba373a7767fff089a494ab1deb142147f8934d"
       url "https://github.com/gfazioli/octoscope/releases/download/v#{version}/octoscope_#{version}_Linux_x86_64.tar.gz"
     end
   end
